@@ -10,7 +10,7 @@ Your job is to set up those identities and show the project owner who made each 
 
 - Sign in to the [Microsoft Entra admin center](https://entra.microsoft.com/) with your own lab administrator account and multifactor authentication (MFA). Check that the directory name is your workforce test tenant. Your account needs permission to create users, invite guests, and manage security groups. [Workforce tenant setup](https://learn.microsoft.com/en-us/entra/fundamentals/create-new-tenant)
 - Have a mailbox you control **outside** the test tenant for Jordan’s invitation. A separate browser profile lets you accept as Jordan while your admin session stays open.
-- Entra ID Free covers the hands-on steps in an existing test tenant. The help desk role decision is a written exercise. Save your eligible Microsoft 365 E5 (no Teams) free trial for Week 2. The live cohort will activate it together on Tuesday, January 12, 2027.
+- Entra ID Free covers the hands-on steps in an existing test tenant. The help desk role decision is a written exercise. Save your eligible Microsoft 365 E5 (no Teams) free trial for Week 2. Activate it at the start of Week 2.
 
 ## 1. Create the two employee accounts
 
