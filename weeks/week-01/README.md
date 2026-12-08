@@ -4,13 +4,13 @@
 
 On Monday morning, Maya Torres starts as a Houston engineer. Jordan Lee, an outside surveyor, joins her project for 30 days. Both need a place on the project portal’s access list. Maya also belongs on the Houston staff list. Avery Brooks works in Austin and belongs on neither list.
 
-Your job is to set up those identities and show the project owner who made each list. This week you’ll verify group membership. In Week 4 you’ll connect the portal to the project group and test sign-in.
+Your job is to set up those identities and show the project owner who made each list. This week you’ll verify group membership. In Week 3 you’ll connect the portal to the project group and test sign-in.
 
 ## Before you start
 
 - Sign in to the [Microsoft Entra admin center](https://entra.microsoft.com/) with your own lab administrator account and multifactor authentication (MFA). Check that the directory name is your workforce test tenant. Your account needs permission to create users, invite guests, and manage security groups. [Workforce tenant setup](https://learn.microsoft.com/en-us/entra/fundamentals/create-new-tenant)
 - Have a mailbox you control **outside** the test tenant for Jordan’s invitation. A separate browser profile lets you accept as Jordan while your admin session stays open.
-- Entra ID Free covers the hands-on steps in an existing test tenant. The help desk role decision is a written exercise. Save your premium trial for the Week 2 recovery lab.
+- Entra ID Free covers the hands-on steps in an existing test tenant. The help desk role decision is a written exercise. Save your eligible Microsoft 365 E5 (no Teams) free trial for Week 2. The live cohort will activate it together on Tuesday, January 12, 2027.
 
 ## 1. Create the two employee accounts
 
@@ -54,7 +54,7 @@ You can add Jordan to the project group while the invitation is pending. [Guest 
 | `WS-HOU-Staff` | Maya Torres | Employees in the Houston office |
 | `WS-HOU-Portal` | Maya Torres and Jordan Lee | People approved for the project portal |
 
-Jordan’s 30-day contract is a business requirement. This direct group membership stays in place until someone removes it. You’ll configure expiring contractor access in Week 6.
+Jordan’s 30-day contract is a business requirement. This direct group membership stays in place until someone removes it. You’ll configure expiring contractor access in Week 5.
 
 ## 4. Verify all three people
 
