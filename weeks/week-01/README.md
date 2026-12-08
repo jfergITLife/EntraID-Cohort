@@ -29,9 +29,15 @@ Your job is to set up those identities and show the project owner who made each 
 2. Open Jordan’s profile. Confirm **User type** is **Guest**. On **Overview**, find **My Feed → B2B collaboration** and read **Invitation state**. You can also find it under **Properties**.
 3. In the separate browser profile, open the email and accept the invitation using the invited identity. Return to the admin session and refresh Jordan’s profile. Record the state you see. **Pending acceptance** means the invitation is outstanding. **Accepted** means Jordan completed redemption.
 
-![Example guest profile. The B2B collaboration card shows the invitation is pending.][guest-state]
+**Expected results for Jordan Lee**
 
-*Microsoft’s example shows an enabled guest whose invitation is still pending. You can put Jordan in the project group while the invitation is pending. [Guest invitations in Microsoft Entra](https://learn.microsoft.com/en-us/entra/external-id/add-users-administrator#external-user-invitations).*
+| What to check | Before Jordan accepts | After Jordan accepts and you refresh |
+| --- | --- | --- |
+| Display name | Jordan Lee | Jordan Lee |
+| User type | Guest | Guest |
+| Invitation state | Pending acceptance | Accepted |
+
+You can add Jordan to the project group while the invitation is pending. [Guest invitations in Microsoft Entra](https://learn.microsoft.com/en-us/entra/external-id/add-users-administrator#external-user-invitations).
 
 ## 3. Build the two access lists
 
@@ -88,4 +94,3 @@ Save your **three-row membership record** and your **one-sentence help desk deci
 </details>
 
 [user-menu]: https://learn.microsoft.com/en-us/entra/fundamentals/media/how-to-create-delete-users/create-new-user-menu.png
-[guest-state]: https://learn.microsoft.com/en-us/entra/fundamentals/media/how-to-create-delete-users/external-user-invitation-state.png
